@@ -59,7 +59,8 @@
       25.045722,
       121.510642
     ],
-    "currentRouteName": "T1 - Taoyuan to Taipei"
+    "currentRouteName": "T1 - Taoyuan to Taipei",
+    "currentCity": "臺北市"
   },
   "taiwan": {
     "totalDistanceKm": 50.8,
@@ -74,7 +75,8 @@
       25.045722,
       121.510642
     ],
-    "currentRouteName": "T1 - Taoyuan to Taipei"
+    "currentRouteName": "T1 - Taoyuan to Taipei",
+    "currentCity": "臺北市"
   },
   "tripDates": {
     "japan": {
@@ -98,5 +100,5 @@
       "to": "2026-12-16"
     }
   },
-  "generatedAt": "2026-12-14T16:43:02.646Z"
+  "generatedAt": "2026-12-15T21:03:19.161Z"
 }
